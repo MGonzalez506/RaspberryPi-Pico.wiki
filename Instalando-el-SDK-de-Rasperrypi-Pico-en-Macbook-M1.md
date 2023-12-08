@@ -27,7 +27,10 @@ sudo nano ~/.bash_profile
 ```
 
 Quedando de una forma similar a esta:
-`export PICO_SDK_PATH=EL_PATH_ANTERIOR`
+```
+export PICO_SDK_PATH=EL_PATH_ANTERIOR
+export PICO_PATH=EL_PATH_ANTERIOR
+```
 
 Se cierra y se reinicia el bash_profile
 `source ~/.bash_profile`
