@@ -4,6 +4,10 @@
 brew install --cask gcc-arm-embedded
 ```
 
+# Install GNU tool cha in
+
+[GNU Toolchain](https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads)
+
 # Instalando las dependencias necesarias para correr ARM y CMake
 
 ```
