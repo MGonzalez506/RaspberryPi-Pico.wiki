@@ -1,20 +1,15 @@
 # Install ARM Toolchain via Homebrew
 
+If gcc-arm-cc has been installed before, remove them with the following commands:
 ```
-brew install --cask gcc-arm-embedded
+brew uninstall --force arm-none-eabi-gcc
+brew uninstall --force arm-none-eabi-binutils
 ```
 
-# Install GNU tool cha in
-
-[GNU Toolchain](https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads)
-
-# Instalando las dependencias necesarias para correr ARM y CMake
+Y luego instala la dependencia gcc-arm-embedded
 
 ```
-brew install cmake
-brew tap ArmMbed/homebrew-formulae
-brew install arm-none-eabi-gcc
-
+brew install gcc-arm-embedded
 ```
 
 Tomado de: [RaspberryPi SDK](https://www.robertthasjohn.com/post/how-to-set-up-the-raspberry-pi-pico-for-development-on-macos)
