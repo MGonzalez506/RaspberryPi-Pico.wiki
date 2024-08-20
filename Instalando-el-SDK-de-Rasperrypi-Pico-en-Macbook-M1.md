@@ -40,6 +40,28 @@ export PICO_PATH=EL_PATH_ANTERIOR
 Se cierra y se reinicia el bash_profile
 `source ~/.bash_profile`
 
+# Instalando `PicoTool`
+```
+cd ~
+git clone https://github.com/raspberrypi/picotool
+cd picotool
+mkdir build
+cd build
+cmake ..
+make -j8
+sudo make install
+```
+
+## Ahora se puede almacenar como variable de ambiente:
+```
+sudo nano ~/.bash_profile
+```
+### Y agregar seguidamente la dirección hacia el picotool
+```
+export PICOTOOL_FETCH_FROM_GIT_PATH="EL_PATH_TO_PICOTOOL"
+```
+
+
 # Ahora hay que descargar un ejemplo para probarlo
 
 Luego desde el terminal se entra al archivo donde se encuentre la descarga y correr el CMake y luego el build para crear los archivos necesarios para la programación, entre ellos el más importante el .uf2
