@@ -16,9 +16,9 @@ Tomado de: [RaspberryPi SDK](https://www.robertthasjohn.com/post/how-to-set-up-t
 
 # Entrar al lugar donde quedará el SDK
 ```
-cd ~
-git clone -b master https://github.com/raspberrypi/pico-sdk.git
-cd pico-sdk
+cd ~ &&
+git clone -b master https://github.com/raspberrypi/pico-sdk.git &&
+cd pico-sdk &&
 git submodule update --init
 
 ```
