@@ -42,14 +42,15 @@ Se cierra y se reinicia el bash_profile
 
 # Instalando `PicoTool`
 ```
-cd ~
-git clone https://github.com/raspberrypi/picotool
-cd picotool
-mkdir build
-cd build
-cmake ..
-make -j8
+cd ~ &&
+git clone https://github.com/raspberrypi/picotool &&
+cd picotool &&
+mkdir build &&
+cd build &&
+cmake .. &&
+make -j8 &&
 sudo make install
+
 ```
 
 ## Ahora se puede almacenar como variable de ambiente:
