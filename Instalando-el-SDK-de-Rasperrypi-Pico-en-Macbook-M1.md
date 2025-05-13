@@ -49,7 +49,8 @@ mkdir build &&
 cd build &&
 cmake .. &&
 make -j8 &&
-sudo make install
+sudo make install &&
+cd ..
 
 ```
 
@@ -67,8 +68,8 @@ export PICOTOOL_FETCH_FROM_GIT_PATH="EL_PATH_TO_PICOTOOL"
 
 Luego desde el terminal se entra al archivo donde se encuentre la descarga y correr el CMake y luego el build para crear los archivos necesarios para la programación, entre ellos el más importante el .uf2
 ```
-cd ~/Documents/GitHub/RaspberryPi-Pico/Blinking_LED/build
-cmake ..
+cd ~/Documents/GitHub/RaspberryPi-Pico/Blinking_LED/build &&
+cmake .. &&
 make -j8
 
 ```
